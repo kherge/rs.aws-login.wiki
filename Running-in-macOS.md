@@ -15,12 +15,12 @@ On more recent versions of macOS, Gatekeeper will block your attempt to run the 
     <tr>
       <th style="text-align:right;vertical-align:top">2</th>
       <td style="vertical-align:top">Click <strong>Cancel</strong> in this dialog.</td>
-      <td><img src="assets/1.png"/></td>
+      <td><img src="https://raw.githubusercontent.com/kherge/rs.aws-login/main/assets/1.png"/></td>
     </tr>
     <tr>
       <th style="text-align:right;vertical-align:top">3</th>
       <td style="vertical-align:top">Go to <strong>System Preferences</strong>.</td>
-      <td><img src="assets/2.png"/></td>
+      <td><img src="https://raw.githubusercontent.com/kherge/rs.aws-login/main/assets/2.png"/></td>
     </tr>
     <tr>
       <th style="text-align:right">4</th>
@@ -29,7 +29,7 @@ On more recent versions of macOS, Gatekeeper will block your attempt to run the 
     <tr>
       <th style="text-align:right;vertical-align:top">5</th>
       <td style="vertical-align:top"><p>You should see the following message:</p><blockquote><p>"aws-login" was blocked from use because it is not from an identified developer.</p></blockquote><p>Click <strong>Allow Anyway</strong>.</p></td>
-      <td><img src="assets/3.png"/></td>
+      <td><img src="https://raw.githubusercontent.com/kherge/rs.aws-login/main/assets/3.png"/></td>
     </tr>
     <tr>
       <th style="text-align:right">6</th>
@@ -38,7 +38,7 @@ On more recent versions of macOS, Gatekeeper will block your attempt to run the 
     <tr>
       <th style="text-align:right;vertical-align:top">7</th>
       <td style="vertical-align:top">Click <strong>Open</strong> in this dialog.</td>
-      <td><img src="assets/4.png"/></td>
+      <td><img src="https://raw.githubusercontent.com/kherge/rs.aws-login/main/assets/4.png"/></td>
     </tr>
     <tr>
       <th style="text-align:right">8</th>
