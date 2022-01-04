@@ -10,3 +10,10 @@ Creating and publishing a release
 5. Push the tags to GitHub.
 
 The `release` workflow will detect the new tag, publish the crate to Crates.io, build release for each supported platform, and create a new Release page. Once the new Release page has been created, use [this release](https://github.com/kherge/rs.aws-login/releases/tag/1.0.1) as a reference on how to document new ones.
+
+Managing Signing Certificates
+-----------------------------
+
+### macOS Builds
+
+The certificate expires on **January 3, 2027** and will need to be replaced.
